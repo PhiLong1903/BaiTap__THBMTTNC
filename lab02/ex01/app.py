@@ -1,4 +1,4 @@
-from flask import Flask, render_template, request, json
+from flask import Flask, render_template, request
 from cipher.caesar import CaesarCipher
 
 app = Flask(__name__)
@@ -8,7 +8,7 @@ app = Flask(__name__)
 def home():
     return render_template('index.html')
 
-#router routes for caesar cypher
+#router routes for caesar cipher
 @app.route("/caesar")
 def caesar():
     return render_template('caesar.html')
