@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 
-# Form implementation generated from reading ui file './ui/rsa.ui'
+# Form implementation generated from reading ui file 'ui/rsa.ui'
 #
 # Created by: PyQt5 UI code generator 5.15.11
 #
@@ -9,8 +9,9 @@
 
 
 from PyQt5 import QtCore, QtGui, QtWidgets
-import os 
+import os
 os.environ["QT_QPA_PLATFORM_PLUGIN_PATH"] = "../platforms"
+
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -42,6 +43,9 @@ class Ui_MainWindow(object):
         self.btn_sign = QtWidgets.QPushButton(self.centralwidget)
         self.btn_sign.setGeometry(QtCore.QRect(670, 440, 93, 28))
         self.btn_sign.setObjectName("btn_sign")
+        self.btn_gen_keys = QtWidgets.QPushButton(self.centralwidget)
+        self.btn_gen_keys.setGeometry(QtCore.QRect(870, 70, 93, 28))
+        self.btn_gen_keys.setObjectName("btn_gen_keys")
         self.label = QtWidgets.QLabel(self.centralwidget)
         self.label.setGeometry(QtCore.QRect(10, 140, 55, 16))
         self.label.setObjectName("label")
@@ -79,6 +83,7 @@ class Ui_MainWindow(object):
         self.btn_decrypt.setText(_translate("MainWindow", "Decrypt"))
         self.btn_verify.setText(_translate("MainWindow", "Verify"))
         self.btn_sign.setText(_translate("MainWindow", "Sign"))
+        self.btn_gen_keys.setText(_translate("MainWindow", "Generate Keys"))
         self.label.setText(_translate("MainWindow", "Plaintext"))
         self.label_2.setText(_translate("MainWindow", "Information"))
         self.label_3.setText(_translate("MainWindow", "Signature"))

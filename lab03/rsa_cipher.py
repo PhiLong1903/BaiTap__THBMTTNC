@@ -74,13 +74,13 @@ class MyApp(QMainWindow):
     def call_api_sign(self):
         url = "http://127.0.0.1:5000/api/rsa/sign"
         payload = {
-            "message": self.ui.txt_info.toPlainText(),
+            "message": self.ui.txt_information.toPlainText(),
         }
         try:
             response = requests.post(url, json=payload)
             if response.status_code == 200:
                 data = response.json()
-                self.ui.txt_sign.setText(data["signature"])
+                self.ui.txt_signature.setText(data["signature"])
 
                 msg = QMessageBox()
                 msg.setIcon(QMessageBox.Information)
@@ -94,8 +94,8 @@ class MyApp(QMainWindow):
     def call_api_verify(self):
         url = "http://127.0.0.1:5000/api/rsa/verify"
         payload = {
-            "message": self.ui.txt_info.toPlainText(),
-            "signature": self.ui.txt_sign.toPlainText()
+            "message": self.ui.txt_information.toPlainText(),
+            "signature": self.ui.txt_signature.toPlainText()
         }
         try:
             response = requests.post(url, json=payload)
